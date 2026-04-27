@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,9 +7,40 @@
 </head>
 <body>
     <script>
-        var nome = (prompt("Digite o nome: "));
-        var parafusos = parseInt(prompt("Digite o numero de parafusos"));
-        var parafusos =  
+        var nomeCliente = prompt("Digite o nome do cliente:");
+
+var precoParafuso = parseFloat(prompt("Preço do parafuso:"));
+var precoPorca = parseFloat(prompt("Preço da porca:"));
+var precoArruela = parseFloat(prompt("Preço da arruela:"));
+
+var qtdParafusos = parseInt(prompt("Quantidade de parafusos:"));
+var qtdPorcas = parseInt(prompt("Quantidade de porcas:"));
+var qtdArruelas = parseInt(prompt("Quantidade de arruelas:"));
+
+
+var totalParafusos = precoParafuso * qtdParafusos;
+var totalPorcas = precoPorca * qtdPorcas;
+var totalArruelas = precoArruela * qtdArruelas;
+
+
+var descontoParafusos = totalParafusos * 0.20;
+var descontoPorcas = totalPorcas * 0.10;
+var descontoArruelas = totalArruelas * 0.30;
+
+
+var totalDesconto = descontoParafusos + descontoPorcas + descontoArruelas;
+
+
+var totalCompra = (totalParafusos + totalPorcas + totalArruelas) - totalDesconto;
+
+
+document.write("<h2>Resumo da Compra</h2>");
+document.write("Cliente: " + nomeCliente + "<br>");
+document.write("Quantidade de parafusos: " + qtdParafusos + "<br>");
+document.write("Quantidade de porcas: " + qtdPorcas + "<br>");
+document.write("Quantidade de arruelas: " + qtdArruelas + "<br>");
+document.write("Total de desconto: R$ " + totalDesconto.toFixed(2) + "<br>");
+document.write("Total a pagar: R$ " + totalCompra.toFixed(2) + "<br>");
     </script>
 </body>
 </html>

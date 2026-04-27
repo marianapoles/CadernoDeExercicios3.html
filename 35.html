@@ -8,15 +8,15 @@
 <body>
     <script>
         var nome = prompt("Digite seu nome:");
-        var n1 = prompt("Digite a nota da prova de Portugues:");
-        var n2 = prompt("Digite a nota da prova de matematica:");
-        var n3 = prompt("Digite a nota da prova de conhecimentos Gerais:");
-
+        var n1 = parseFloat(prompt("Digite a nota da prova de Portugues:"));
+        var n2 = parseFloat(prompt("Digite a nota da prova de matematica:"));
+        var n3 =  parseFloat(prompt("Digite a nota da prova de Conhecimentos Gerais:"));
+        
         if (n1 >= 7, n2 >= 7, n3 >= 7) {
-            document.write(nome + "Aluno APROVADO:" );
+            document.write(nome + "Aluno APROVADA" );
 
         }else if (n1 <= 7, n2 <= 7, n3 >= 7) {
-            document.write(nome + "Aluno Reprovado:" );
+            document.write(nome + "Aluno REPROVADA" );
         }
     </script>
 </body>
